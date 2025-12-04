@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+     xmlns:android="http://schemas.android.com/apk/res/android"
+     xmlns:app="http://schemas.android.com/apk/res-auto"
+     android:layout_height="wrap_content"
+     android:layout_width="match_parent"
+     android:clickable="true"
+     android:layout_margin="8dp"
+     app:cardElevation="12dp"
+     app:cardBackgroundColor="@android:color/transparent"
+     app:cardCornerRadius="20dp"
+     android:focusable="true"
+     android:foreground="?attr/selectableItemBackground">
+
+    <FrameLayout
+         android:layout_height="match_parent"
+         android:layout_width="match_parent">
+
+        <View
+             android:layout_height="match_parent"
+             android:layout_width="match_parent"
+             android:background="@drawable/gradient_card_vibrant" />
+
+        <View
+             android:layout_height="match_parent"
+             android:layout_width="match_parent"
+             android:background="@drawable/rotating_shine_effect"
+             android:alpha="0.2"
+             android:id="@+id/card_shine_overlay" />
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+             android:layout_height="match_parent"
+             android:layout_width="match_parent"
+             android:padding="20dp">
+
+            <ImageView
+                 android:layout_height="56dp"
+                 android:layout_width="56dp"
+                 android:src="@drawable/ic_gift"
+                 android:contentDescription="Feature Icon"
+                 android:background="@drawable/bg_icon_feature_glow"
+                 app:layout_constraintTop_toTopOf="parent"
+                 app:tint="@android:color/white"
+                 android:padding="12dp"
+                 app:layout_constraintStart_toStartOf="parent"
+                 android:id="@+id/iv_feature_icon" />
+
+            <com.google.android.material.textview.MaterialTextView
+                 android:layout_height="wrap_content"
+                 android:layout_width="0dp"
+                 android:ellipsize="end"
+                 android:textSize="18sp"
+                 android:textColor="@android:color/white"
+                 app:layout_constraintStart_toEndOf="@+id/iv_feature_icon"
+                 android:layout_marginStart="16dp"
+                 app:layout_constraintTop_toTopOf="@+id/iv_feature_icon"
+                 app:layout_constraintEnd_toEndOf="parent"
+                 android:maxLines="1"
+                 android:id="@+id/tv_feature_title"
+                 android:text="Daily Bonus Claim"
+                 android:textStyle="bold" />
+
+            <LinearLayout
+                 android:layout_height="wrap_content"
+                 android:layout_width="0dp"
+                 android:gravity="center_vertical"
+                 android:orientation="horizontal"
+                 app:layout_constraintStart_toStartOf="@+id/tv_feature_title"
+                 app:layout_constraintEnd_toEndOf="parent"
+                 android:layout_marginTop="6dp"
+                 app:layout_constraintBottom_toBottomOf="@+id/iv_feature_icon">
+
+                <ImageView
+                     android:layout_height="20dp"
+                     android:layout_width="20dp"
+                     android:src="@drawable/ic_coin"
+                     android:contentDescription="Points Icon"
+                     app:tint="#FFD700" />
+
+                <com.google.android.material.textview.MaterialTextView
+                     android:layout_height="wrap_content"
+                     android:layout_width="wrap_content"
+                     android:textSize="15sp"
+                     android:textColor="@android:color/white"
+                     android:layout_marginStart="6dp"
+                     android:id="@+id/tv_feature_points"
+                     android:text="+500 Points"
+                     android:textStyle="bold" />
+
+            </LinearLayout>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </FrameLayout>
+
+</com.google.android.material.card.MaterialCardView>

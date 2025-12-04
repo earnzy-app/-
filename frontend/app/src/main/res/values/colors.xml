@@ -1,0 +1,75 @@
+<resources>
+	<!-- Professional Blue Primary (replacing indigo) -->
+	<color name="colorPrimary">#1E40AF</color>
+	<color name="colorPrimaryDark">#1E3A8A</color>
+	<color name="colorAccent">#0084FF</color>
+	<color name="colorControlHighlight">#201E40AF</color>
+	<color name="colorControlNormal">#60A5FA</color>
+    	<color name="secondary">#60A5FA</color>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Primary Colors - Professional Blue Palette -->
+    <color name="primary">#1E40AF</color>
+    <color name="primary_dark">#1E3A8A</color>
+    <color name="primary_light">#60A5FA</color>
+    <color name="primary_color">#1E40AF</color>
+    
+    <!-- Accent Colors - Sky Blue -->
+    <color name="accent">#0084FF</color>
+    <color name="accent_light">#38BDF8</color>
+    <color name="accent_color">#0084FF</color>
+    
+    <!-- Background Colors - Pure White & Light Grays -->
+    <color name="background">#FFFFFF</color>
+    <color name="surface">#FAFBFC</color>
+    <color name="surface_variant">#F3F4F6</color>
+    <color name="glass_background">#F5FAFBFC</color>
+    <color name="background_gradient_start">#1E40AF</color>
+    <color name="background_gradient_end">#0EA5E9</color>
+    <color name="card_background">#FFFFFF</color>
+    
+    <!-- Text Colors - Dark Gray for Professional Look -->
+    <color name="text_primary">#1F2937</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="text_hint">#9CA3AF</color>
+ <color name="primary_Dark">#1F2937</color>
+    
+    <!-- Status Colors - Kept for consistency -->
+    <color name="success">#059669</color>
+    <color name="success_color">#059669</color>
+    <color name="warning">#D97706</color>
+    <color name="error">#DC2626</color>
+    <color name="error_color">#DC2626</color>
+    <color name="info">#0284C7</color>
+    
+    <!-- Feature Colors - Blue Tones -->
+    <color name="daily_bonus_bg">#DBEAFE</color>
+    <color name="spin_wheel_bg">#0EA5E9</color>
+    <color name="scratch_card_bg">#BAE6FD</color>
+    <color name="offerwall_bg">#D1FAE5</color>
+    
+    <!-- UI Elements -->
+    <color name="divider">#E5E7EB</color>
+    <color name="ripple_color">#201E40AF</color>
+    <color name="light_gray">#F3F4F6</color>
+    
+    <!-- Bottom Navigation -->
+    <color name="bottom_nav_selected">#1E40AF</color>
+    <color name="bottom_nav_unselected">#D1D5DB</color>
+    
+    <!-- Gradient Colors - Blue Professional Gradient -->
+    <color name="gradient_start">#1E40AF</color>
+    <color name="gradient_mid">#0EA5E9</color>
+    <color name="gradient_end">#0284C7</color>
+    
+    <!-- Glass Effect -->
+    <color name="glass_white">#F5FAFBFC</color>
+    <color name="glass_overlay">#20FFFFFF</color>
+    <color name="textColor">#1F2937</color>
+</resources>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Base deep gradient background -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="135"
+                android:startColor="#4A148C"
+                android:centerColor="#880E4F"
+                android:endColor="#B71C1C"
+                android:type="linear" />
+            <corners android:radius="20dp" />
+            <stroke android:color="#300A52" android:width="1dp"/>
+        </shape>
+    </item>
+    <!-- Inner subtle translucent layer for a "glassy" or "metallic" sheen -->
+    <item android:top="1dp" android:bottom="1dp" android:left="1dp" android:right="1dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="225"
+                android:startColor="#20FFFFFF"
+                android:centerColor="#05FFFFFF"
+                android:endColor="#00FFFFFF"
+                android:type="linear" />
+            <corners android:radius="19dp" />
+        </shape>
+    </item>
+    <!-- Very faint highlight overlay for more depth -->
+    <item android:top="2dp" android:bottom="2dp" android:left="2dp" android:right="2dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#10FFFFFF" />
+            <corners android:radius="18dp" />
+        </shape>
+    </item>
+</layer-list>

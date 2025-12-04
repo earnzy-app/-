@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Primary background gradient - Professional Blue -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <gradient
+        android:angle="135"
+        android:startColor="#1E40AF"
+        android:centerColor="#0EA5E9"
+        android:endColor="#BAE6FD"
+        android:type="linear" />
+</shape>
