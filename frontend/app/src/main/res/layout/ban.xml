@@ -9,7 +9,7 @@
 		android:id="@+id/linear1"
 		android:layout_width="match_parent"
 		android:layout_height="match_parent"
-		android:background="#FFFFFF"
+		android:background="@color/white"
 		android:gravity="center_horizontal|center_vertical"
 		android:orientation="vertical">
 		<TextView
@@ -20,7 +20,7 @@
 			android:text="🚫 Access Denied"
 			android:textSize="25sp"
 			android:textStyle="bold"
-			android:textColor="#000000" />
+			android:textColor="@color/text_primary" />
 		<com.airbnb.lottie.LottieAnimationView
 			android:id="@+id/lottie1"
 			android:layout_width="match_parent"
@@ -40,6 +40,6 @@
 			android:text="Your device has been permanently blocked due to policy violation. Please contact support if you believe this is a mistake."
 			android:textSize="16sp"
 			android:textStyle="bold"
-			android:textColor="#000000" />
+			android:textColor="@color/text_primary" />
 	</LinearLayout>
 </LinearLayout>

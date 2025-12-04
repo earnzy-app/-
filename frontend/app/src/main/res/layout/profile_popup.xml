@@ -5,7 +5,7 @@
 	android:layout_height="wrap_content"
 	android:orientation="vertical"
 	android:padding="24dp"
-	android:background="#121212">
+	android:background="@color/background">
 
 	<ImageView
 		android:id="@+id/profile_img"
@@ -31,7 +31,7 @@
 		android:id="@+id/email_txt"
 		android:layout_width="match_parent"
 		android:layout_height="wrap_content"
-		android:textColor="#B0B0B0"
+		android:textColor="@color/text_hint"
 		android:textSize="14sp"
 		android:gravity="center" />
 

@@ -33,7 +33,7 @@
                 android:layout_height="wrap_content"
                 android:text="Welcome Back"
                 android:textSize="26sp"
-                android:textColor="#1F1F1F"
+                android:textColor="@color/text_primary"
                 android:fontFamily="@font/poppins_medium"
                 android:alpha="0" />
 
@@ -44,7 +44,7 @@
                 android:layout_marginTop="4dp"
                 android:text="Sign in to continue your journey."
                 android:textSize="16sp"
-                android:textColor="#606060"
+                android:textColor="@color/text_secondary"
                 android:fontFamily="@font/poppins_regular"
                 android:alpha="0" />
 
@@ -63,7 +63,7 @@
                 android:layout_height="wrap_content"
                 android:text="I agree to the Terms of Service and Privacy Policy"
                 android:textSize="12sp"
-                android:textColor="#606060"
+                android:textColor="@color/text_secondary"
                 android:fontFamily="@font/poppins_regular"
                 android:alpha="0" />
 
@@ -74,7 +74,7 @@
                 android:layout_marginTop="12dp"
                 android:gravity="center_horizontal|center_vertical"
                 android:textSize="12sp"
-                android:textColor="#D32F2F"
+                android:textColor="@color/error"
                 android:fontFamily="@font/poppins_regular"
                 android:visibility="gone" />
 
@@ -94,7 +94,7 @@
                     android:gravity="center_horizontal|center_vertical"
                     android:text="Sign in with Google"
                     android:textSize="16sp"
-                    android:textColor="#1F1F1F"
+                    android:textColor="@color/text_primary"
                     android:drawableStart="@drawable/googleg_standard_color_18"
                     android:fontFamily="@font/poppins_medium"
                     android:paddingStart="24dp"

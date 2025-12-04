@@ -30,7 +30,7 @@
         <com.airbnb.lottie.LottieAnimationView
              android:layout_height="match_parent"
              android:layout_width="match_parent"
-             android:background="#F5F5F5"
+             android:background="@color/surface"
              android:scaleX="1.4"
              android:scaleY="1.4"
              app:lottie_url="https://earnzy-8e714.firebaseapp.com/animation/profile.json"
@@ -59,7 +59,7 @@
              android:layout_width="wrap_content"
              android:textSize="12sp"
              android:fontFamily="sans-serif-medium"
-             android:textColor="#757575"
+             android:textColor="@color/text_secondary"
              android:id="@+id/greeting_text"
              android:text="Good Morning," />
 
@@ -151,7 +151,7 @@
                      android:layout_width="wrap_content"
                      android:includeFontPadding="false"
                      android:textSize="18sp"
-                     android:textColor="#FF6F00"
+                     android:textColor="@color/colorAccent"
                      android:layout_marginStart="6dp"
                      android:id="@+id/coins_text"
                      android:text="0"

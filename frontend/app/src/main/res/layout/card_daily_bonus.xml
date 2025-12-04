@@ -44,7 +44,7 @@
             android:layout_height="wrap_content"
             android:text="Claim your reward!"
             android:textSize="13sp"
-            android:textColor="#E0FFFFFF"
+            android:textColor="@color/white"
             android:layout_marginTop="4dp" />
 
     </LinearLayout>
